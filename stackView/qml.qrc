@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>Page3.qml</file>
+        <file>singlton/Globals.qml</file>
+        <file>singlton/qmldir</file>
+        <file>Page1.qml</file>
+    </qresource>
+</RCC>
